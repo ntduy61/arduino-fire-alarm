@@ -121,8 +121,13 @@ int threshold = 300;
 ---
 
 ## 📷 Demo (Optional)
-<img width="1220" height="2712" alt="Screenshot_2026-04-29-21-55-29-016_com miui gallery" src="https://github.com/user-attachments/assets/34b11824-812a-4709-8e32-643261ec7b1a" />
-<img width="1220" height="2712" alt="Screenshot_2026-04-29-21-54-56-047_com miui gallery" src="https://github.com/user-attachments/assets/67f3421b-f32c-4b22-afc4-bcade65af124" />
+
+### ✅ Normal Condition (Safe)
+<img width="400" alt="Screenshot_2026-04-29-21-54-56-047_com miui gallery" src="https://github.com/user-attachments/assets/67f3421b-f32c-4b22-afc4-bcade65af124" />
+
+### 🚨 Fire Alert Condition
+<img width="400" alt="Screenshot_2026-04-29-21-55-29-016_com miui gallery" src="https://github.com/user-attachments/assets/34b11824-812a-4709-8e32-643261ec7b1a" />
+
 
 
 
